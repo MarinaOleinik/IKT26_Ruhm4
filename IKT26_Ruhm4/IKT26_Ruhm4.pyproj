@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>fb08cf36-ba9d-42dd-99f7-995b397f56a3</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Too_2_1.py</StartupFile>
+    <StartupFile>Too_3_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -22,10 +22,12 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="IKT26_Ruhm4.py" />
-    <Compile Include="Teema2_Valikud.py" />
+    <Compile Include="Teema_2_Valikud.py" />
+    <Compile Include="Teema_3_Kordused.py" />
     <Compile Include="Too_2_1.py" />
     <Compile Include="Too_1_1.py" />
     <Compile Include="Too_1_3.py" />
+    <Compile Include="Too_3_1.py" />
     <Compile Include="Vigade_otsing.py" />
   </ItemGroup>
   <ItemGroup>
