@@ -1,5 +1,5 @@
 while True:
-    print("Vali ülesanne 1-4, 0-väljumiseks:")
+    print("Vali ülesanne 1-7, 0-väljumiseks:")
     valik= input("Sisesta valik: ")
     if valik=="1":
         print("Ülesanne 1")
@@ -46,6 +46,66 @@ while True:
           #Koosta programm, mis väljastab ekraanile arvude ruudud vahemikus 10 kuni 20
         for i in range(10, 21):  #i=10,11,12,...,20
             print(f"{i} ruut on {i**2}")
+    elif valik=="5":
+        #5
+        # Koosta programm, mis arvutab ainult negatiivsete arvude summa N sisestatud arvu seast.
+        # N väärtus sisestatakse klaviatuurilt.
+        summa = 0
+        try:
+            N = int(input("Sisesta arv N: "))
+            for i in range(N):
+                arv = float(input(f"Sisesta {i+1}. arv: "))
+                if arv < 0:
+                    summa += arv
+            print(f"Negatiivsete arvude summa on: {summa}")
+        except ValueError:
+            print("Sisestatud väärtus ei ole arv.")
+    elif valik=="6":
+        #6
+        # Klaviatuurilt sisestatakse N arvu.
+    # Koosta programm, mis määrab sisestatud arvude seast:
+    # negatiivsete arvude arvu,
+    # positiivsete arvude arvu,
+    # nullide arvu.
+    # (N väärtus sisestatakse klaviatuurilt.)
+        negatiivsed = 0
+        positiivsed = 0
+        nullid = 0
+        try:
+            N = int(input("Sisesta arv N: "))
+            for i in range(N):
+                arv = float(input(f"Sisesta {i+1}. arv: "))
+                if arv < 0:
+                    negatiivsed += 1
+                elif arv > 0:
+                    positiivsed += 1
+                else:
+                    nullid += 1
+            print(f"Negatiivsete arvude arv: {negatiivsed}")
+            print(f"Positiivsete arvude arv: {positiivsed}")
+            print(f"Nullide arv: {nullid}")
+        except ValueError:
+            print("Sisestatud väärtus ei ole arv.")
+    elif valik=="7":
+        #7
+        #Väljastada ekraanile arvud, mis on K-ga jaguvad vahemikust [A, B].
+        try:
+            A = int(input("Sisesta arv A: "))
+            B = int(input("Sisesta arv B: "))
+            K = int(input("Sisesta arv K: "))
+            if A > B:
+                print("A peab olema väiksem või võrdne B-ga.")
+                A, B = B, A  # Vahetame A ja B väärtused, kui A > B
+            print(f"Arvud vahemikus [{A}, {B}], mis on {K}-ga jaguvad:")
+            for i in range(A, B + 1):
+                if i % K == 0:
+                    print(i)
+        except ValueError:
+            print("Sisestatud väärtus ei ole täisarv.")
     elif valik=="0":
         print("Väljun programmist.")
         break
+    # tee ise, 
+    # vali 5 tööd, tee need ära ja saada lingid. 
+    # Töö 3.1
+   
